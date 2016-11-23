@@ -5,5 +5,5 @@
 ###Configuration  
 ##Current State  
 ##Current Issues  
-###See the Issue Tracker for details
+[Issue Tracker](https://github.com/pundit-project/pundit/issues)
 ##Roadmap  
