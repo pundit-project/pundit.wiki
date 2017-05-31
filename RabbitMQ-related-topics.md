@@ -8,9 +8,10 @@
 * Pika version 0.9.6 or higher.
 * Erlang (version R16B03??? or higher for RabbitMQ 3.6.x).
 * RabbitMQ server 3.6.x.
+* the Perl RabbitMQ client ???
 #### - PuNDITC Central Server
 * Erlang (version R16B03??? or higher for RabbitMQ 3.6.x).
-* RabbitMQ server 3.6.x. 
+* RabbitMQ server 3.6.x.
 
 ### Where to get the packages?
 #### Pika
