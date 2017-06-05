@@ -1,4 +1,4 @@
-## RabbitMQ Installation & Setup on a PuNDIT-Agent host node
+## RabbitMQ Installation & Setup on a PuNDIT-Agent host
 
 ## Installation
 yum install [?package name]
