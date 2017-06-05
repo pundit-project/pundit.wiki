@@ -33,6 +33,7 @@ From the official RabbitMQ website:
 > It is advisable to delete the guest user or change the password to something private, particularly if your broker is accessible publicly.
 
 
+## Testing the installed RabbitMQ server
 
 ### Sending/and receiving data to/and from a local RabbitMQ server
 > https://www.rabbitmq.com/tutorials/tutorial-one-python.html
