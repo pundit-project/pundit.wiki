@@ -39,16 +39,20 @@ Available from the official website
 > https://www.rabbitmq.com/install-rpm.html
 
 
-## Setting up the RabbitMQ server after installation (INCOMPLETE)
-1. Open port 5672 (Not needed for the RabbitMQ server on PuNDIT Agents)
+## Setting up the RabbitMQ server after installation
+1. Open port 5672 (not needed if PuNDIT agent is deployed on the perfSonar node).
 ```sh
 iptables -I INPUT 4 -p tcp --dport 5672 -j ACCEPT
 ```
-2. (Optional) To use rabbitmqctl web-ui, open port 15672 as well.
+(Optional) To use rabbitmqctl web-ui, open port 15672 as well.
 Access the web-ui at http://ip address:15672
 
-3. Create a new credential 
+2. Start rabbitmq-server.
+```sh
+service rabbitmq-server start
+```
 
+3. Create a new credential.
 IF the PuNDIT agent is deployed on a separate machine:
 ```sh
 rabbitmqctl add_user [user_id] [user password]
@@ -63,6 +67,8 @@ FOR BOTH CASES:
 From the official RabbitMQ website:
 > https://www.rabbitmq.com/access-control.html
 > It is advisable to delete the guest user or change the password to something private, particularly if your broker is accessible publicly.
+
+
 
 ### Sending/and receiving data to/and from a local RabbitMQ server
 > https://www.rabbitmq.com/tutorials/tutorial-one-python.html
