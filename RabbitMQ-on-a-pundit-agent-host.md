@@ -34,6 +34,9 @@ From the official RabbitMQ website:
 > https://www.rabbitmq.com/access-control.html
 > It is advisable to delete the guest user or change the password to something private, particularly if your broker is accessible publicly.
 
+4. Creating a new exchange.
+TODO
+
 
 ## Testing the installed RabbitMQ server
 
