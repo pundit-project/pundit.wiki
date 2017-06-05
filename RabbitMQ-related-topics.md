@@ -59,9 +59,10 @@ IF the perfSonar and the PuNDIT Agent are on the same host:
 No new credential needs to be created. However, it is still recommended that the default password for guest be changed. See below.
 
 FOR BOTH CASES:
-The official RabbitMQ team recommends that the default password : 
+
+From the official RabbitMQ website:
 > https://www.rabbitmq.com/access-control.html
->It is advisable to delete the guest user or change the password to something private, particularly if your broker is accessible publicly.
+> It is advisable to delete the guest user or change the password to something private, particularly if your broker is accessible publicly.
 
 ### Sending/and receiving data to/and from a local RabbitMQ server
 > https://www.rabbitmq.com/tutorials/tutorial-one-python.html
