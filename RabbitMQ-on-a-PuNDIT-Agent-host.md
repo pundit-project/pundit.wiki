@@ -1,7 +1,9 @@
 ## RabbitMQ Installation & Setup on a PuNDIT-Agent host
 
 ## Installation
+```terminal
 yum install [?package name]
+```
 
 ## Setting up the Rabbit MQ server
 1. Open port 5672 (not needed if PuNDIT-Agent is deployed on the perfSonar node).
