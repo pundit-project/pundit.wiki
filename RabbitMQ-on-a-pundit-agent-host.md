@@ -22,7 +22,9 @@ service rabbitmq-server start
 IF the PuNDIT agent is deployed on a separate machine:
 ```sh
 rabbitmqctl add_user [user_id] [user password]
+rabbitmqctl set_permissions -p / [user_id] "." "." ".*"
 rabbitmqctl set_user_tags [user_id] administrator
+service rabbitmq-server restart
 ```
 
 IF the perfSonar and the PuNDIT Agent are on the same host:
@@ -36,6 +38,8 @@ From the official RabbitMQ website:
 
 4. Creating a new exchange.
 TODO
+
+5.
 
 
 ## Testing the installed RabbitMQ server
