@@ -1,4 +1,4 @@
-## RabbitMQ Installation & Setup on a PuNDIT-Agent host
+## RabbitMQ Installation & Configuration on a pundit-agent host
 
 ## Installation
 ```terminal
