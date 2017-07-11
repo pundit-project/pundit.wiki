@@ -1,6 +1,8 @@
 Status messages between agent and central
 
-Regex to match: ^[^\|]*\|[^\|]*\|[\d\.]*\|([\d\.]*,[\d\.]*,[\d\.]*,[\d\.]*,[\d\.]*,[\d\.]*;)*$
+Regex to match:
+
+    ^[^\|]*\|[^\|]*\|[\d\.]*\|([\d\.]*,[\d\.]*,[\d\.]*,[\d\.]*,[\d\.]*,[\d\.]*;)*$
 
 Example:
 
